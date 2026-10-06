@@ -6,7 +6,7 @@ _Index-Time Reasoning for Multi-Hop Retrieval-Augmented Generation_
 
 AACL-IJCNLP 2026, Findings
 
-[![arXiv](https://img.shields.io/badge/arXiv-2603.16415-b31b1b.svg)](https://arxiv.org/abs/2603.16415)
+[![arXiv](https://img.shields.io/badge/arXiv-2603.16415-b31b1b.svg)](https://arxiv.org/abs/2603.16415v2)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9+-green.svg)](https://python.org)
 [![Vector Store](https://img.shields.io/badge/Index-FAISS-orange.svg)](https://github.com/facebookresearch/faiss)
@@ -56,7 +56,7 @@ The repository covers:
   booktitle = {Findings of the Association for Computational Linguistics: AACL-IJCNLP 2026},
   year      = {2026},
   note      = {To appear},
-  url       = {https://arxiv.org/abs/2603.16415}
+  url       = {https://arxiv.org/abs/2603.16415v2}
 }
 ```
 
